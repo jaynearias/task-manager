@@ -1,0 +1,10 @@
+While working on the Personal Task Manager project, 
+I learned how important it is to organize tasks efficiently using React components 
+and state management. I realized that handling user input, adding, deleting, 
+and marking tasks as completed requires careful planning to make the app user-friendly. 
+I also improved my understanding of how components communicate through props and 
+how to keep the code clean and organized. 
+Additionally, I had only a small knowledge about pushing codes to GitHub, 
+but now I learned how to push all the codes on my own. 
+Overall, this activity helped me connect theoretical knowledge with 
+practical application in building a functional app.
